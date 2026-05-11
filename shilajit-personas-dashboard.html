@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shilajit US — Persona × Angle Map | Lifecykel</title>
+<style>
+  :root {
+    --navy: #0a2540;
+    --navy-soft: #143a63;
+    --ink: #1a1a1a;
+    --bone: #f7f4ee;
+    --paper: #ffffff;
+    --line: #e2dccf;
+    --accent: #ff5b1f;
+    --accent-soft: #ffe9de;
+    --green: #1f7a4d;
+    --muted: #6b6b6b;
+    --shadow: 0 8px 24px rgba(10,37,64,0.08);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    background: var(--bone);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 3rem 2rem 5rem; }
+  header.top {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+    color: white;
+    padding: 3rem 2rem 2.5rem;
+    margin-bottom: 2.5rem;
+  }
+  header.top .inner { max-width: 1280px; margin: 0 auto; }
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.72rem;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+  header.top h1 {
+    font-size: clamp(1.7rem, 3.5vw, 2.6rem);
+    margin: 0 0 0.6rem;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  header.top p {
+    margin: 0;
+    color: rgba(255,255,255,0.78);
+    max-width: 760px;
+    font-size: 1rem;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.7);
+  }
+  .meta-row span strong { color: white; font-weight: 600; }
+
+  h2.section-title {
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    font-weight: 700;
+    margin: 0 0 1.2rem;
+  }
+
+  .summary {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.6rem 1.8rem;
+    margin-bottom: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.6rem;
+  }
+  .summary .stat .num {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.1;
+  }
+  .summary .stat .lbl {
+    font-size: 0.78rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-top: 0.3rem;
+  }
+
+  .persona-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+  @media (min-width: 920px) {
+    .persona-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .persona {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .persona-head {
+    padding: 1.4rem 1.6rem 1.2rem;
+    background: linear-gradient(180deg, var(--bone) 0%, var(--paper) 100%);
+    border-bottom: 1px solid var(--line);
+  }
+  .persona-num {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.6rem;
+  }
+  .persona-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 0.3rem;
+    letter-spacing: -0.01em;
+  }
+  .persona-demo {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin: 0 0 0.9rem;
+  }
+  .persona-snapshot {
+    font-size: 0.92rem;
+    color: var(--ink);
+    margin: 0 0 0.9rem;
+    line-height: 1.55;
+  }
+  .triggers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.4rem 0 0;
+  }
+  .triggers span {
+    font-size: 0.72rem;
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+
+  .angles { padding: 0.4rem 0; }
+  .angle {
+    padding: 1.1rem 1.6rem 1.3rem;
+    border-top: 1px dashed var(--line);
+  }
+  .angle:first-child { border-top: none; padding-top: 1.3rem; }
+  .angle-tag {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    margin-bottom: 0.45rem;
+  }
+  .angle-headline {
+    font-size: 1.02rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0 0 0.4rem;
+    line-height: 1.35;
+  }
+  .angle-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.6rem 1.2rem;
+    margin-top: 0.65rem;
+    font-size: 0.85rem;
+  }
+  @media (min-width: 600px) {
+    .angle-grid { grid-template-columns: 110px 1fr; }
+  }
+  .angle-grid dt {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    font-weight: 600;
+    padding-top: 0.05rem;
+  }
+  .angle-grid dd {
+    margin: 0 0 0.2rem;
+    color: var(--ink);
+  }
+  .examples {
+    margin-top: 0.8rem;
+    padding: 0.8rem 1rem;
+    background: var(--bone);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 8px 8px 0;
+    font-size: 0.85rem;
+  }
+  .examples .lbl {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    display: block;
+  }
+  .examples ul { margin: 0; padding-left: 1.1rem; }
+  .examples li { margin: 0.2rem 0; }
+
+  .footer-note {
+    margin-top: 3rem;
+    padding: 1.4rem 1.8rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .footer-note strong { color: var(--ink); }
+
+  @media print {
+    body { background: white; }
+    header.top { background: var(--navy) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .persona { break-inside: avoid; box-shadow: none; }
+    .angle { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="inner">
+    <div class="eyebrow">Lifecykel US — Shilajit Pure Resin</div>
+    <h1>Persona × Angle Map</h1>
+    <p>Four buyer personas for US Shilajit market. Two creative angles per persona = 8 ad concepts to feed the static brief stage. Built from Lifecykel review pool, US market data (Grand View 2024), and Reddit / Trustpilot user voice.</p>
+    <div class="meta-row">
+      <span><strong>Client:</strong> Lifecykel US</span>
+      <span><strong>Product:</strong> Shilajit Pure Resin (15g, $61.20)</span>
+      <span><strong>Date:</strong> 2026-04-30</span>
+      <span><strong>Stage:</strong> Persona &rarr; Angle (pre-brief)</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <h2 class="section-title">Market Snapshot</h2>
+  <div class="summary">
+    <div class="stat"><div class="num">$29.5M&rarr;$50.1M</div><div class="lbl">US Shilajit market 2024 &rarr; 2030</div></div>
+    <div class="stat"><div class="num">29.2%</div><div class="lbl">Sexual-health share of category revenue</div></div>
+    <div class="stat"><div class="num">100% male</div><div class="lbl">Lifecykel reviewer sample (25-64)</div></div>
+    <div class="stat"><div class="num">30-60%</div><div class="lbl">Amazon Shilajit listings underdose fulvic acid</div></div>
+  </div>
+
+  <h2 class="section-title">Personas &amp; Creative Angles</h2>
+
+  <div class="persona-grid">
+
+    <!-- 1 -->
+    <article class="persona">
+      <div class="persona-head">
+        <span class="persona-num">01</span>
+        <h3 class="persona-name">Testosterone-Curious Lifter</h3>
+        <p class="persona-demo">Male · 28-40 · Lifts 4-5×/wk · Follows Huberman, Rogan, Ben Greenfield</p>
+        <p class="persona-snapshot">TRT-curious but not ready for needles. Wants harder pumps, faster recovery, higher drive. Will pay for quality if proof is there. Already on creatine + ashwagandha.</p>
+        <div class="triggers">
+          <span>Natural T</span><span>Recovery</span><span>Pump</span><span>Drive</span>
+        </div>
+      </div>
+      <div class="angles">
+
+        <div class="angle">
+          <span class="angle-tag">Angle A · The TRT Alternative</span>
+          <h4 class="angle-headline">"Natural T support — without the needles."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Solution-aware</dd>
+            <dt>Hook</dt><dd>Comparison: Shilajit vs TRT vs supermarket test boosters</dd>
+            <dt>Emotion</dt><dd>Edge / control / "I'm not done yet"</dd>
+            <dt>Proof</dt><dd>Clinical study: serum testosterone increase in 90 days; 84+ trace minerals; lab-tested fulvic acid %</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Side-by-side: TRT vial vs Shilajit jar vs gas-station T booster</li>
+            <li>Bar chart: serum T % change at 90 days</li>
+          </ul></div>
+        </div>
+
+        <div class="angle">
+          <span class="angle-tag">Angle B · Workout Fuel</span>
+          <h4 class="angle-headline">"More reps. More minerals. Less crash."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Solution-aware</dd>
+            <dt>Hook</dt><dd>Pre-workout reframe: clean training energy + mid-session stamina without caffeine spike-crash</dd>
+            <dt>Emotion</dt><dd>Drive / progress / "I want to push harder, not blow up"</dd>
+            <dt>Proof</dt><dd>Mineral repletion (sweat loss); fulvic acid mitochondrial energy support; Lifecykel "pre-workout" use-case on PDP</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Jar + scoop + shaker bottle: "the cleanest pre-workout in your stack"</li>
+            <li>Energy curve graph: pre-workout spike-crash vs Shilajit smooth output across whole session</li>
+          </ul></div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- 2 -->
+    <article class="persona">
+      <div class="persona-head">
+        <span class="persona-num">02</span>
+        <h3 class="persona-name">Declining Dad</h3>
+        <p class="persona-demo">Male · 40-55 · Married, kids · Used to be sharper, leaner, more energetic</p>
+        <p class="persona-snapshot">Wakes up tired. Can't lose the gut. Mood flatter. Wife noticed. Won't say "low T" out loud. Wants to feel like himself at 35 — sharp, present, capable.</p>
+        <div class="triggers">
+          <span>Vitality</span><span>Mood</span><span>Sleep</span><span>Sharpness</span>
+        </div>
+      </div>
+      <div class="angles">
+
+        <div class="angle">
+          <span class="angle-tag">Angle A · "Feel Like Yourself Again"</span>
+          <h4 class="angle-headline">"The morning scoop that brought my 30s back."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Problem-aware</dd>
+            <dt>Hook</dt><dd>Identity loss &rarr; identity return; testimonial-led</dd>
+            <dt>Emotion</dt><dd>Relief / dignity / reclaiming self</dd>
+            <dt>Proof</dt><dd>William B. (55-64) review: "good product just feel more like myself…more energy better sleeping better mood"</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Real customer review screenshot, brand-styled</li>
+            <li>"I forgot what awake felt like" headline + jar in morning kitchen scene</li>
+          </ul></div>
+        </div>
+
+        <div class="angle">
+          <span class="angle-tag">Angle B · Energy + Mood + Sleep Stack</span>
+          <h4 class="angle-headline">"Three problems most men over 40 fix with one jar."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Solution-aware</dd>
+            <dt>Hook</dt><dd>Bundled benefit: energy + sleep + mood as one root issue</dd>
+            <dt>Emotion</dt><dd>Efficiency / "I don't have time for 5 supplements"</dd>
+            <dt>Proof</dt><dd>Mineral deficiency stat (62%+ Americans deficient in magnesium); Shilajit = 84+ trace minerals</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Three-icon row: energy / sleep / mood &rarr; one jar</li>
+            <li>"Stop stacking pills. Start with the source." minimalist design</li>
+          </ul></div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="persona">
+      <div class="persona-head">
+        <span class="persona-num">03</span>
+        <h3 class="persona-name">Burnt-Out Office Worker</h3>
+        <p class="persona-demo">Male · 30-50 · Founder / dev / consultant / sales · Coffee stopped working</p>
+        <p class="persona-snapshot">3pm crash. 4 coffees deep, still foggy. Deadline pressure. Doesn't want stimulants — wants clarity. Buys quality if science is solid. Reads Huberman / Hyman, not extreme biohacker.</p>
+        <div class="triggers">
+          <span>Clean energy</span><span>Focus</span><span>No crash</span><span>Brain fog</span>
+        </div>
+      </div>
+      <div class="angles">
+
+        <div class="angle">
+          <span class="angle-tag">Angle A · The Coffee Replacer</span>
+          <h4 class="angle-headline">"The morning supplement replacing my third coffee."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Problem-aware &rarr; Solution-aware</dd>
+            <dt>Hook</dt><dd>Caffeine fatigue / clean alternative / "no jitters, no crash"</dd>
+            <dt>Emotion</dt><dd>Frustration with stimulants / desire for sustained focus</dd>
+            <dt>Proof</dt><dd>Reddit voice: "natural energy unlike caffeine, no afternoon crash"</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>4 empty coffee cups + 1 Shilajit jar with "this replaced this" arrow</li>
+            <li>Energy curve graph: caffeine spike-crash vs Shilajit smooth</li>
+          </ul></div>
+        </div>
+
+        <div class="angle">
+          <span class="angle-tag">Angle B · Brain Fog Killer</span>
+          <h4 class="angle-headline">"The morning scoop that cleared my 3pm brain fog."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Problem-aware</dd>
+            <dt>Hook</dt><dd>Reframe: brain fog isn't a stimulant problem, it's a mineral + mitochondrial problem</dd>
+            <dt>Emotion</dt><dd>"Aha" / intellectual respect / I-was-doing-it-wrong</dd>
+            <dt>Proof</dt><dd>Fulvic acid mitochondrial study; cognitive performance metrics; 84+ trace minerals</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Brain illustration with mineral icons feeding it; before/after focus state</li>
+            <li>"Sharp by 3pm" headline + jar in office desk scene, science-led layout</li>
+          </ul></div>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="persona">
+      <div class="persona-head">
+        <span class="persona-num">04</span>
+        <h3 class="persona-name">Sexual Vitality / Married Man</h3>
+        <p class="persona-demo">Male · 35-55 · In a long-term relationship · Libido and confidence slipping</p>
+        <p class="persona-snapshot">Bedroom isn't what it was at 30. Won't go to a doctor about it yet. Embarrassed to search. Wants something that "supports healthy male vitality" without naming the problem. 29% of category buys this for exactly this.</p>
+        <div class="triggers">
+          <span>Drive</span><span>Confidence</span><span>Stamina</span><span>Discreet</span>
+        </div>
+      </div>
+      <div class="angles">
+
+        <div class="angle">
+          <span class="angle-tag">Angle A · "Get the Spark Back"</span>
+          <h4 class="angle-headline">"Most guys over 40 quietly want the same thing back."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Problem-aware (unspoken)</dd>
+            <dt>Hook</dt><dd>Permission / "you're not the only one" / spousal angle</dd>
+            <dt>Emotion</dt><dd>Relief / longing / discreet hope</dd>
+            <dt>Proof</dt><dd>Sexual-health = 29% of category; "supports healthy male vitality" compliance frame</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Couple in soft lifestyle shot (no overt sexualisation), copy carries weight</li>
+            <li>Tasteful bedside photo: jar + watch + book; text-led hook</li>
+          </ul></div>
+        </div>
+
+        <div class="angle">
+          <span class="angle-tag">Angle B · Heritage / "3,000 Years Before Viagra"</span>
+          <h4 class="angle-headline">"The Himalayan supplement men used 3,000 years before there was a pill."</h4>
+          <dl class="angle-grid">
+            <dt>Awareness</dt><dd>Solution-aware</dd>
+            <dt>Hook</dt><dd>Ancient credibility / non-pharma alternative / dignity</dd>
+            <dt>Emotion</dt><dd>Pride / sovereignty / "natural is who I am"</dd>
+            <dt>Proof</dt><dd>Ayurvedic heritage; mineral pitch geology; lab-tested purity</dd>
+          </dl>
+          <div class="examples"><span class="lbl">Static directions</span><ul>
+            <li>Cinematic Himalayan landscape + jar overlay</li>
+            <li>Timeline visual: 3000 BC &rarr; 1998 (Viagra) &rarr; today</li>
+          </ul></div>
+        </div>
+
+      </div>
+    </article>
+
+  </div>
+
+  <div class="footer-note">
+    <strong>Next step:</strong> lock or refine these 8 angles, then move to ad brief stage — 2-3 statics per angle = ~16-24 ads. Each brief will define layout, headline variants, image direction, copy, CTA. <br><br>
+    <strong>Copy compliance:</strong> use "supports" not "helps" or "treats". No claims about curing, raising T to specific %, or replacing medical treatment. Lab-tested + 3rd-party COA = strongest rational proof across all personas. Avoid the word "resin" in ad copy — use "supplement", "boost", "scoop", or product name. <br><br>
+    <strong>Visual compliance (Sexual Vitality persona):</strong> tasteful only — no overt sexual imagery, no anatomical innuendo. Couple shots = soft lifestyle, eye contact, hands, morning kitchen. Lean on copy + ancient/heritage imagery to carry the message. Meta will reject anything explicit and the brand voice doesn't support it.
+  </div>
+
+</div>
+
+</body>
+</html>

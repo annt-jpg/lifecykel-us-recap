@@ -1,0 +1,791 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Shilajit US — Creative Pack · Lifecykel · May 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-base:#FFFFFF; --bg-alt:#F7F6F5; --bg-card:#FFFFFF;
+    --border:#E0DEDC; --text-primary:#070909; --text-secondary:#4A4A4A; --text-muted:#888888;
+    --wp:#EA4648; --wp-bg:rgba(234,70,72,0.06);
+    --green:#047857; --green-bg:rgba(4,120,87,0.07);
+    --amber:#B45309; --amber-bg:rgba(180,83,9,0.07);
+    --blue:#1D4ED8; --blue-bg:rgba(29,78,216,0.07);
+    --lc-gold:#F4B400; --lc-dark:#0E0E0E;
+    --r-sm:6px; --r-md:10px; --r-lg:14px; --r-xl:20px; --r-full:999px;
+  }
+  *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg-base); color:var(--text-primary); font-family:'Poppins',system-ui,sans-serif; font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1280px; margin:0 auto; padding:0 28px; }
+  p { margin-bottom:14px; color:var(--text-secondary); line-height:1.65; }
+  strong { color:var(--text-primary); font-weight:700; }
+  a { color:inherit; }
+
+  nav#site-nav { position:sticky; top:0; z-index:100; background:rgba(255,255,255,0.97); backdrop-filter:blur(16px); border-bottom:1px solid var(--border); padding:12px 0; }
+  nav .nav-inner { display:flex; align-items:center; justify-content:space-between; gap:24px; }
+  .nav-left { display:flex; align-items:center; gap:14px; }
+  .nav-logo-wp { font-family:'Poppins',sans-serif; font-weight:900; font-size:20px; color:var(--wp); letter-spacing:-0.02em; }
+  .nav-divider { width:1px; height:18px; background:var(--border); }
+  .nav-client { font-size:11px; font-weight:700; color:var(--text-muted); letter-spacing:0.04em; text-transform:uppercase; }
+  .nav-links { display:flex; gap:4px; flex-wrap:wrap; }
+  .nav-links a { font-size:11px; font-weight:700; padding:5px 10px; border-radius:var(--r-full); text-decoration:none; color:var(--text-muted); border:1px solid transparent; transition:all 0.15s; }
+  .nav-links a:hover { color:var(--wp); border-color:var(--wp); }
+  .btn-download { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:700; padding:8px 14px; border-radius:var(--r-full); border:1px solid var(--text-primary); background:var(--text-primary); color:#fff; cursor:pointer; }
+  .btn-download:hover { background:var(--wp); border-color:var(--wp); }
+
+  .hero { padding:64px 0 36px; }
+  .hero .label { font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--wp); display:block; margin-bottom:14px; }
+  .hero h1 { font-size:clamp(32px,4.8vw,48px); font-weight:900; letter-spacing:-0.03em; line-height:1.06; color:var(--text-primary); margin-bottom:16px; }
+  .hero .lede { font-size:16.5px; color:var(--text-secondary); max-width:820px; line-height:1.6; margin-bottom:0; }
+  .meta-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+  .meta-pill { display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:700; padding:6px 14px; border-radius:var(--r-full); }
+  .meta-pill.product { background:var(--green-bg); color:var(--green); }
+  .meta-pill.format { background:var(--blue-bg); color:var(--blue); }
+  .meta-pill.market { background:var(--amber-bg); color:var(--amber); }
+  .meta-pill.priority { background:var(--wp-bg); color:var(--wp); }
+
+  section { padding:56px 0 72px; }
+  section + section { border-top:1px solid var(--border); }
+  section:nth-child(even) { background:var(--bg-alt); }
+  .label { font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:var(--wp); display:block; margin-bottom:10px; }
+  .section-title { font-size:clamp(22px,3vw,32px); font-weight:800; line-height:1.16; color:var(--text-primary); margin-bottom:10px; letter-spacing:-0.02em; }
+  .section-sub { font-size:14.5px; color:var(--text-secondary); max-width:820px; margin-bottom:0; line-height:1.6; }
+
+  .overview-stats { display:grid; grid-template-columns:repeat(4,1fr); background:var(--bg-card); border:1px solid var(--border); border-radius:var(--r-lg); overflow:hidden; margin-top:14px; }
+  .overview-stat { padding:18px 22px; border-right:1px solid var(--border); }
+  .overview-stat:last-child { border-right:0; }
+  .overview-lbl { font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--wp); margin-bottom:6px; }
+  .overview-val { font-size:15px; font-weight:700; color:var(--text-primary); line-height:1.35; }
+
+  .overview-msgs-label { font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--wp); margin:32px 0 12px; }
+  .overview-msgs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .msg-card { background:var(--bg-card); border:1px solid var(--border); border-left:3px solid var(--wp); border-radius:var(--r-lg); padding:16px 18px; display:flex; align-items:flex-start; gap:14px; }
+  .msg-num { font-family:'SFMono-Regular',Menlo,Monaco,monospace; font-size:18px; font-weight:700; color:var(--wp); line-height:1; flex-shrink:0; padding-top:2px; }
+  .msg-body { display:flex; flex-direction:column; gap:4px; min-width:0; }
+  .msg-body strong { font-size:14px; font-weight:700; color:var(--text-primary); line-height:1.3; }
+  .msg-body span { font-size:13px; color:var(--text-secondary); line-height:1.5; }
+
+  /* persona banners */
+  .persona-banner { padding:28px 32px; border-radius:var(--r-xl); margin-bottom:30px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  .persona-banner.p1 { background:linear-gradient(135deg,#1a0e0e,#7a1f1f); color:#fff; }
+  .persona-banner.p2 { background:linear-gradient(135deg,#0a1830,#1f3d7a); color:#fff; }
+  .persona-banner.p3 { background:linear-gradient(135deg,#2e1a0a,#8a5516); color:#fff; }
+  .persona-banner.p4 { background:linear-gradient(135deg,#1a0a2e,#5a2589); color:#fff; }
+  .persona-num { font-size:11px; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; padding:5px 12px; background:rgba(255,255,255,0.18); border-radius:var(--r-full); white-space:nowrap; flex-shrink:0; }
+  .persona-banner h2 { font-size:24px; font-weight:900; letter-spacing:-0.02em; margin:0 0 4px; }
+  .persona-banner p { font-size:13.5px; color:rgba(255,255,255,0.78); margin:0; line-height:1.5; }
+
+  /* angle headers */
+  .angle-block { margin-bottom:42px; }
+  .angle-header { padding:14px 0 18px; border-bottom:1px solid var(--border); margin-bottom:22px; display:flex; gap:14px; align-items:baseline; flex-wrap:wrap; }
+  .angle-tag { font-size:10px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--wp); background:var(--wp-bg); padding:4px 11px; border-radius:var(--r-full); white-space:nowrap; }
+  .angle-line { font-size:14.5px; color:var(--text-primary); font-weight:600; font-style:italic; line-height:1.4; }
+
+  /* concept grid */
+  .concept-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,400px)); gap:22px; align-items:start; justify-content:start; }
+
+  .concept-card { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--r-lg); overflow:hidden; display:flex; flex-direction:column; box-shadow:0 1px 3px rgba(0,0,0,0.04); }
+  section:nth-child(even) .concept-card { box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+
+  .concept-id-bar { background:var(--bg-alt); padding:10px 16px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  section:nth-child(even) .concept-id-bar { background:var(--bg-base); }
+  .concept-id { font-family:'SFMono-Regular',Menlo,Monaco,monospace; font-size:12px; font-weight:700; color:var(--text-primary); letter-spacing:0.04em; }
+  .concept-format { font-size:10px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; padding:3px 9px; border-radius:var(--r-full); background:var(--lc-dark); color:#fff; }
+
+  /* visual zone — image as background, CSS overlay headline */
+  .concept-visual {
+    position:relative;
+    aspect-ratio:1/1;
+    background:#222;
+    overflow:hidden;
+    container-type:inline-size;
+  }
+  .concept-visual img { width:100%; height:100%; object-fit:cover; display:block; }
+  .concept-visual .scrim { position:absolute; inset:0; background:linear-gradient(to bottom, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.05) 35%, rgba(0,0,0,0.05) 60%, rgba(0,0,0,0.6) 100%); pointer-events:none; }
+  .concept-visual .scrim.bottom-only { background:linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.7) 100%); }
+  .concept-visual .scrim.top-only { background:linear-gradient(to bottom, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.05) 45%, rgba(0,0,0,0) 100%); }
+  .concept-visual .scrim.light { background:linear-gradient(to bottom, rgba(255,255,255,0) 0%, rgba(255,255,255,0) 55%, rgba(0,0,0,0.45) 100%); }
+
+  .vis-tag { position:absolute; top:11cqw; left:11cqw; font-size:2.6cqw; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; padding:1.5cqw 3.2cqw; border-radius:999px; background:rgba(255,255,255,0.85); color:var(--lc-dark); backdrop-filter:blur(6px); z-index:3; }
+  .vis-tag.dark { background:rgba(0,0,0,0.55); color:#fff; }
+
+  .vis-headline { position:absolute; left:8cqw; right:8cqw; z-index:3; color:#fff; font-weight:900; letter-spacing:-0.018em; line-height:1.05; text-shadow:0 2px 16px rgba(0,0,0,0.45); font-size:7.5cqw; }
+  .vis-headline.serif { font-family:'DM Serif Display',serif; font-weight:400; letter-spacing:0; line-height:1.1; }
+  .vis-headline.sm { font-size:6.2cqw; }
+  .vis-headline.xl { font-size:9.4cqw; }
+  .vis-headline.dark { color:var(--lc-dark); text-shadow:none; }
+  .vis-headline.bottom { bottom:10cqw; }
+  .vis-headline.top { top:18cqw; }
+  .vis-headline.center { top:50%; transform:translateY(-50%); }
+
+  .vis-cta-pill { position:absolute; bottom:8cqw; right:8cqw; z-index:3; font-size:2.6cqw; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; padding:1.6cqw 3.4cqw; border-radius:999px; background:var(--lc-gold); color:var(--lc-dark); }
+
+  /* text-led pure-typography mocks (F or D when used as orange typography) */
+  .concept-visual.text-led { background:var(--wp); display:flex; align-items:center; justify-content:center; padding:8cqw; }
+  .concept-visual.text-led .vis-headline { position:static; color:#fff; font-size:9cqw; line-height:1.04; text-shadow:none; left:auto; right:auto; max-width:100%; }
+  .concept-visual.text-led .corner-jar { position:absolute; bottom:5cqw; right:5cqw; width:22cqw; height:22cqw; border-radius:8px; overflow:hidden; box-shadow:0 4px 16px rgba(0,0,0,0.25); z-index:3; }
+  .concept-visual.text-led .corner-jar img { object-fit:cover; }
+  .concept-visual.text-led .corner-cap { position:absolute; bottom:5cqw; right:5cqw; font-size:2.4cqw; font-weight:700; color:rgba(255,255,255,0.92); z-index:4; max-width:30cqw; text-align:right; line-height:1.25; }
+
+  /* light-bg variant for editorial / data viz that overlay a graphic */
+  .concept-visual.light-mode .scrim { background:linear-gradient(to bottom, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 50%, rgba(0,0,0,0.35) 100%); }
+
+  /* copy block under visual */
+  .concept-copy { padding:18px 18px 20px; display:flex; flex-direction:column; gap:12px; }
+  .field { padding-top:10px; border-top:1px dashed var(--border); }
+  .field:first-child { padding-top:0; border-top:0; }
+  .field-label { font-size:10px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--wp); margin-bottom:5px; display:flex; gap:6px; align-items:center; }
+  .field-label .charcount { color:var(--text-muted); font-weight:600; letter-spacing:0; text-transform:none; font-size:10px; }
+  .field-value { font-size:13.5px; line-height:1.55; color:var(--text-primary); }
+  .field-value.headline { font-weight:700; font-size:14.5px; }
+  .field-value.dirn { color:var(--text-secondary); font-size:12.5px; line-height:1.5; }
+  .field-value.pt { white-space:pre-line; }
+  .field-value.dirn strong { color:var(--text-primary); }
+  .cta-pill { display:inline-flex; align-items:center; padding:5px 12px; background:var(--lc-dark); color:#fff; font-size:11px; font-weight:800; letter-spacing:0.06em; text-transform:uppercase; border-radius:var(--r-full); }
+  .src-pill { display:inline-flex; align-items:center; gap:6px; padding:4px 10px; background:var(--wp-bg); color:var(--wp); font-family:'SFMono-Regular',Menlo,monospace; font-size:11px; font-weight:700; border-radius:var(--r-full); }
+
+  /* footer */
+  footer { padding:48px 0 60px; border-top:1px solid var(--border); background:var(--bg-alt); }
+  footer .footer-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:24px; }
+  footer .foot-block strong { display:block; font-size:11px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--wp); margin-bottom:10px; }
+  footer .foot-block ul { list-style:none; padding:0; }
+  footer .foot-block li { font-size:13px; color:var(--text-secondary); padding:6px 0; border-bottom:1px solid var(--border); }
+  footer .foot-block li:last-child { border-bottom:0; }
+  footer .foot-block li code { font-family:'SFMono-Regular',Menlo,monospace; font-size:11px; color:var(--wp); background:var(--wp-bg); padding:1px 6px; border-radius:4px; }
+
+  /* attribution under review headline */
+  .vis-headline .attrib { display:block; font-size:0.55em; font-weight:600; letter-spacing:0.02em; opacity:0.88; margin-top:1.2cqw; font-style:normal; }
+
+  /* coffee-mock placeholder for split-screen left halves */
+  .concept-visual.split .coffee-mock { width:100%; height:100%; background:linear-gradient(135deg,#3a2a1a 0%,#1a0e07 100%); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:2cqw; padding:6cqw; position:relative; }
+  .concept-visual.split .coffee-mock::before { content:"☕ ☕ ☕ ☕"; font-size:9cqw; line-height:1; letter-spacing:0.5cqw; }
+  .concept-visual.split .coffee-mock-cap { font-size:2.2cqw; font-weight:700; color:rgba(255,255,255,0.7); letter-spacing:0.06em; text-transform:uppercase; text-align:center; max-width:80%; line-height:1.3; }
+
+  /* lc-brand variant for text-led — black + gold instead of red */
+  .concept-visual.text-led.lc-brand { background:var(--lc-dark); }
+  .concept-visual.text-led.lc-brand .vis-headline { color:#fff; }
+  .concept-visual.text-led.lc-brand .vis-headline em,
+  .concept-visual.text-led.lc-brand .vis-headline .gold { color:var(--lc-gold); font-style:normal; }
+  .concept-visual.text-led.lc-brand .corner-cap { color:rgba(244,180,0,0.92); }
+
+  /* split-screen */
+  .concept-visual.split { display:grid; grid-template-columns:1fr 1fr; gap:0; padding:0; background:#fff; container-type:inline-size; }
+  .concept-visual.split .split-half { position:relative; overflow:hidden; }
+  .concept-visual.split .split-half:first-child { border-right:2px solid #fff; }
+  .concept-visual.split .split-half img { width:100%; height:100%; object-fit:cover; display:block; }
+  .concept-visual.split .split-label { position:absolute; top:6cqw; left:6cqw; font-size:2.6cqw; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; padding:1.4cqw 3cqw; border-radius:999px; background:rgba(0,0,0,0.7); color:#fff; backdrop-filter:blur(6px); z-index:3; }
+  .concept-visual.split .split-arrow { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); font-size:9cqw; font-weight:900; color:#fff; background:var(--lc-dark); width:14cqw; height:14cqw; border-radius:50%; display:flex; align-items:center; justify-content:center; z-index:4; box-shadow:0 4px 16px rgba(0,0,0,0.3); }
+  .concept-visual.split .split-graph { position:absolute; left:6cqw; right:6cqw; bottom:18cqw; height:14cqw; z-index:2; pointer-events:none; }
+  .concept-visual.split .split-graph.red { background:linear-gradient(to bottom, transparent 0%, rgba(234,70,72,0.15) 100%); border-bottom:2px solid #EA4648; clip-path:polygon(0% 80%, 12% 25%, 24% 75%, 36% 28%, 48% 78%, 60% 30%, 72% 80%, 84% 35%, 100% 82%, 100% 100%, 0% 100%); }
+  .concept-visual.split .split-graph.green { background:linear-gradient(to bottom, transparent 0%, rgba(4,120,87,0.18) 100%); border-bottom:2px solid #047857; clip-path:polygon(0% 65%, 100% 55%, 100% 100%, 0% 100%); }
+  .concept-visual.split .vis-headline.bottom { position:absolute; left:0; right:0; bottom:6cqw; padding:0 4cqw; color:#fff; text-shadow:0 2px 12px rgba(0,0,0,0.6); z-index:5; }
+
+  @media (max-width:720px) {
+    .concept-grid { grid-template-columns:1fr; }
+    .overview-stats { grid-template-columns:repeat(2,1fr); }
+    .overview-stat { border-right:0; border-bottom:1px solid var(--border); }
+    .overview-stat:nth-child(2) { border-right:0; }
+  }
+
+  @media print {
+    body { background:#fff; }
+    nav#site-nav { display:none; }
+    section { page-break-inside:avoid; }
+    .concept-card { break-inside:avoid; box-shadow:none; }
+  }
+</style>
+</head>
+<body>
+
+<nav id="site-nav">
+  <div class="wrap nav-inner">
+    <div class="nav-left">
+      <span class="nav-logo-wp">webprofits</span>
+      <span class="nav-divider"></span>
+      <span class="nav-client">Lifecykel · Shilajit US</span>
+    </div>
+    <div class="nav-links">
+      <a href="#p1">P1 · Lifter</a>
+      <a href="#p2">P2 · Dad</a>
+      <a href="#p3">P3 · Office</a>
+      <a href="#p4">P4 · Vitality</a>
+    </div>
+    <button class="btn-download" onclick="window.print()">Print / PDF</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="label">Creative Pack · v1 · 2026-05-01</span>
+    <h1>Shilajit US Image Brief Pack</h1>
+    <p class="lede">21 image-ad concepts across 4 personas and 8 angles, mapped onto 7 real product photographs so the designer sees exactly what each ad looks like before execution. Every card shows the full Meta listing — primary text, headline, description, CTA, image direction — with a CSS-overlay headline mocked over the live photograph.</p>
+    <div class="meta-row">
+      <span class="meta-pill product">Shilajit Pure Resin · 15g</span>
+      <span class="meta-pill market">US Meta · Cold + Retargeting</span>
+      <span class="meta-pill format">17 ads · 9 visual formats · 8 source photos</span>
+      <span class="meta-pill priority">Compliance: "supports" only · no resin in copy · PG visuals</span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PERSONA 1 ==================== -->
+<section id="p1">
+  <div class="wrap">
+    <div class="persona-banner p1">
+      <span class="persona-num">Persona 01</span>
+      <div>
+        <h2>Testosterone-Curious Lifter</h2>
+        <p>Male · 28-40 · Lifts 4-5×/wk · TRT-curious · Huberman / Rogan listener</p>
+      </div>
+    </div>
+
+    <!-- ANGLE 1A -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 1A · The TRT Alternative</span>
+        <span class="angle-line">"Natural T support — without the needles."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">1A.1</span><span class="concept-format">Comparison</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/A_hand_dip_studio.jpg" alt="">
+            <div class="scrim top-only"></div>
+            <h3 class="vis-headline top sm">Naturally boost your T.<br>No needles.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text <span class="charcount">~196ch</span></div><div class="field-value pt">Wild-harvested from high-altitude rock crevices.
+Purified in our US facilities.
+Third-party tested for heavy metals, microbial contaminants, and pesticides.
+
+60 serves a jar.
+
+4.9★ from 115 reviews.</div></div>
+            <div class="field"><div class="field-label">Headline <span class="charcount">29ch</span></div><div class="field-value headline">Naturally boost your T.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Lab-tested. 30-day guarantee.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">1A.2</span><span class="concept-format">Real review</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/H_marble_dip_male.jpg" alt="">
+            <div class="scrim bottom-only"></div>
+            <h3 class="vis-headline bottom sm">"Energy is up.<br>Recovery is faster."<br><span class="attrib">— Marcus T., verified buyer</span></h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">"3 weeks in. Feeling stronger. Recovery is noticeably faster."
+— Marcus T., verified buyer.
+
+Wild-harvested resin from pristine mountain ranges, purified in our US facilities, third-party tested.
+
+4.9★ from 115 reviews.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Stronger lifts. Faster recovery.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">115 verified reviews</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">1A.3</span><span class="concept-format">Editorial diagram</span></div>
+          <div class="concept-visual light-mode">
+            <img src="./shilajit_images/D_raw_resin_usa.jpg" alt="">
+            <div class="scrim light"></div>
+            <h3 class="vis-headline bottom dark sm">The minerals that<br>naturally boost&nbsp;T.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Inside one jar of Lifecykel Shilajit:
+fulvic acid, humic acid, vitamins, enzymes, amino acids, antioxidants, and 84+ trace minerals.
+
+Wild-harvested from high-altitude rock crevices.
+
+Purified in our US facilities.
+
+Third-party tested.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Naturally boost T with minerals.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">84+ trace minerals.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Learn More</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">1A.4</span><span class="concept-format">Pattern interrupt</span></div>
+          <div class="concept-visual text-led lc-brand">
+            <h3 class="vis-headline">The scoop that<br>naturally boosts<br>your testosterone.</h3>
+            <div class="corner-jar"><img src="./shilajit_images/F_jar_isolate.jpg" alt=""></div>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Lifters call it the cheapest thing they've added to their morning.
+
+3,000 years of Ayurveda named it 'The Destroyer of Weakness'.
+
+We call it 0.25g in warm water.
+
+60 serves a jar. 4.9★.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Boost your T. The natural way.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">84+ trace minerals.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ANGLE 1B -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 1B · Workout Fuel</span>
+        <span class="angle-line">"More reps. More minerals. Less crash."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">1B.1</span><span class="concept-format">Data viz</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/C_jar_box_marble.jpg" alt="">
+            <div class="scrim top-only"></div>
+            <h3 class="vis-headline top sm">Energy that<br>doesn't crash.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Some lifters use it before training. Some use it on rest days.
+
+Either way: 0.25g of mountain resin in warm water.
+
+Fulvic acid. Humic acid. 84+ trace minerals.
+
+No caffeine. 60 serves a jar. $1.20 a morning.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Sustained energy. No crash.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Clean training fuel.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">1B.2</span><span class="concept-format">Lifestyle action</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/G_red_rock.jpg" alt="">
+            <div class="scrim top-only"></div>
+            <h3 class="vis-headline top sm">The fuel your<br>stack was missing.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">'Destroyer of Weakness' is what 3,000 years of Ayurveda called this resin.
+
+Fulvic acid. Humic acid. 84+ trace minerals.
+
+Wild-harvested from high-altitude rock crevices.
+
+We just put it in a jar.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Stronger workouts. Naturally.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">84+ trace minerals.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+            <div class="field"><div class="field-label">Image direction</div><div class="field-value dirn"><strong>Use source G as base — landscape mineral source story.</strong> Tighten crop on the box-on-rock if needed for 1:1. Boost contrast on the red rock so the orange / box pops. Headline sits top over scrim. Optional small tag bottom-right: "Same minerals. Modern jar."</div></div>
+            <div class="field"><div class="field-label">Source</div><div class="field-value"><span class="src-pill">G · IMG_7148.jpg</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== PERSONA 2 ==================== -->
+<section id="p2">
+  <div class="wrap">
+    <div class="persona-banner p2">
+      <span class="persona-num">Persona 02</span>
+      <div>
+        <h2>Declining Dad</h2>
+        <p>Male · 40-55 · Married, kids · "Used to be sharper" · Won't say "low T"</p>
+      </div>
+    </div>
+
+    <!-- ANGLE 2A -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 2A · Feel Like Yourself Again</span>
+        <span class="angle-line">"The morning scoop that brought my 30s back."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">2A.1</span><span class="concept-format">Review screenshot</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/E_ugc_home.jpg" alt="">
+            <div class="scrim bottom-only"></div>
+            <h3 class="vis-headline bottom serif sm">"Feel more like<br>myself."<br><span class="attrib">— William B., verified buyer</span></h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">"Good product. Feel more like myself taking it along with my biohacker set — more energy, better sleeping, better mood."
+— William B., 55-64, verified buyer.
+
+Shilajit is a mineral-rich resin wild-harvested from rock crevices in pristine mountain ranges.
+
+Inside one jar: fulvic acid, humic acid, 84+ trace minerals, antioxidants — naturally supporting energy, vitality, and overall wellbeing.
+
+4.9★ · 115 reviews · 30-day money-back guarantee.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Get your energy back.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">4.9★ · 115 reviews</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ANGLE 2B -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 2B · Energy + Mood + Sleep Stack</span>
+        <span class="angle-line">"Three problems most men over 40 fix with one jar."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">2B.1</span><span class="concept-format">Infographic</span></div>
+          <div class="concept-visual light-mode">
+            <img src="./shilajit_images/D_raw_resin_usa.jpg" alt="">
+            <div class="scrim light"></div>
+            <h3 class="vis-headline bottom dark sm">Energy. Mood.<br>Sleep. One jar.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Inside one jar:
+fulvic acid, humic acid, 84+ trace minerals, antioxidants.
+
+Wild-harvested from rock crevices in pristine mountain ranges.
+
+Purified in our US facilities. Third-party tested.
+
+60 serves a jar.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Boost energy, mood, and sleep.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">84+ trace minerals.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Learn More</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">2B.2</span><span class="concept-format">Editorial / magazine</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/C_jar_box_marble.jpg" alt="">
+            <div class="scrim top-only"></div>
+            <h3 class="vis-headline top serif sm">The 3-in-1 men over&nbsp;40<br>are switching to.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">The same mountain resin Ayurveda has been using for 3,000 years.
+
+Wild-harvested. Purified in our US facilities. Third-party tested.
+
+0.25g in warm water.
+
+60 serves a jar.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Three benefits. One jar.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">For men over 40.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== PERSONA 3 ==================== -->
+<section id="p3">
+  <div class="wrap">
+    <div class="persona-banner p3">
+      <span class="persona-num">Persona 03</span>
+      <div>
+        <h2>Burnt-Out Office Worker</h2>
+        <p>Male · 30-50 · Founder / dev / sales · 4 coffees deep · Brain fog</p>
+      </div>
+    </div>
+
+    <!-- ANGLE 3A -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 3A · Coffee Replacer</span>
+        <span class="angle-line">"The morning supplement replacing my third coffee."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">3A.1</span><span class="concept-format">Split screen</span></div>
+          <div class="concept-visual split">
+            <div class="split-half"><div class="coffee-mock"><span class="coffee-mock-cap">4 coffees<br>flat-lay<br><em>(designer to source / stage)</em></span></div><span class="split-label">Replace this</span></div>
+            <div class="split-half"><img src="./shilajit_images/B_marble_dip_mug.jpg" alt=""><span class="split-label">With this</span></div>
+            <span class="split-arrow">→</span>
+            <h3 class="vis-headline bottom sm" style="text-align:center;">4 coffees → 1 scoop.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Cup #1 by 7am. Cup #4 by 2pm. Cup #5 was the emergency.
+
+Some founders swap the morning ritual: 0.25g of mountain resin in warm water.
+
+No caffeine. No crash.
+
+60 serves a jar. $1.20 a morning.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Boost your energy naturally.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">No jitters. No crash.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">3A.2</span><span class="concept-format">Split screen · graph</span></div>
+          <div class="concept-visual split">
+            <div class="split-half"><div class="coffee-mock"><span class="coffee-mock-cap">Coffee scene<br><em>(designer to source / stage)</em></span></div><span class="split-label">Coffee</span><span class="split-graph red"></span></div>
+            <div class="split-half"><img src="./shilajit_images/B_marble_dip_mug.jpg" alt=""><span class="split-label">Shilajit</span><span class="split-graph green"></span></div>
+            <h3 class="vis-headline bottom sm" style="text-align:center;">Same energy. Less crash.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Caffeine spikes. Caffeine crashes. Repeat 4 times.
+
+Some founders swap one cup of coffee for 0.25g of mountain resin in warm water.
+
+Fulvic acid. Humic acid. 84+ trace minerals.
+
+No caffeine. Wild-harvested. Lab-tested.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Steady energy. All day.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Sustained focus.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Learn More</span></div></div>
+            <div class="field"><div class="field-label">Image direction</div><div class="field-value dirn"><strong>Split-screen 50/50 — same coffee vs Shilajit beat as 3A.1 but data-driven.</strong> LEFT half = coffee scene (designer sources — coffee cup, beans, or pour shot, NOT Shilajit) with red spike-and-crash energy curve baked over the lower third — 3 peaks, 3 crashes, "Coffee" label. RIGHT half = source B (full colour, marble counter hand-dip) with green steady-elevated curve — same X-axis (7am · 11am · 3pm · 6pm), "Shilajit" label. Headline anchors bottom centre. Both halves clearly visible.</div></div>
+            <div class="field"><div class="field-label">Source</div><div class="field-value"><span class="src-pill">B · DSC06877.jpg</span> + coffee scene (designer sources)</div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">3A.3</span><span class="concept-format">Office desk lifestyle</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/E_ugc_home.jpg" alt="">
+            <div class="scrim bottom-only"></div>
+            <h3 class="vis-headline bottom sm">Tried 4 coffees.<br>This finally worked.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Shilajit is a mineral-rich resin wild-harvested from rock crevices in pristine mountain ranges.
+
+0.25g in warm water gives you the same morning lift — no jitters, no crash.
+
+Inside one jar: fulvic acid, humic acid, 84+ trace minerals, antioxidants.
+
+4.9★ from 115 reviews. 60 serves a jar. 30-day guarantee.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Sharper than your 4th coffee.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">4.9★ · verified.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ANGLE 3B -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 3B · Brain Fog Killer</span>
+        <span class="angle-line">"The morning scoop that cleared my 3pm brain fog."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">3B.1</span><span class="concept-format">Brain infographic</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/A_hand_dip_studio.jpg" alt="">
+            <div class="scrim top-only"></div>
+            <h3 class="vis-headline top sm">Foggy brain.<br>Sharp brain.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Inside one scoop:
+fulvic acid, humic acid, 84+ trace minerals, antioxidants.
+
+Wild-harvested from rock crevices in pristine mountain ranges.
+
+Purified in our US facilities.
+
+Third-party tested.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Beat brain fog naturally.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Mitochondrial support.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Learn More</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">3B.2</span><span class="concept-format">Natural lifestyle</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/E_ugc_home.jpg" alt="">
+            <div class="scrim bottom-only"></div>
+            <h3 class="vis-headline bottom sm">Sharp by 3pm.<br>Not slumped.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">0.25g in warm water. Morning ritual.
+
+The same mountain resin people in the comments are swapping their second coffee for.
+
+Fulvic acid. Humic acid. 84+ trace minerals.
+
+4.9★ · 115 verified reviews · 30-day guarantee.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">No more 3pm slump.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Sharp until 6.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== PERSONA 4 ==================== -->
+<section id="p4">
+  <div class="wrap">
+    <div class="persona-banner p4">
+      <span class="persona-num">Persona 04</span>
+      <div>
+        <h2>Sexual Vitality / Married Man</h2>
+        <p>Male · 35-55 · Long-term relationship · Quietly wants the spark back · Tasteful only — no overt sexual imagery</p>
+      </div>
+    </div>
+
+    <!-- ANGLE 4A -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 4A · Get the Spark Back</span>
+        <span class="angle-line">"Most guys over 40 quietly want the same thing back."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">4A.1</span><span class="concept-format">Soft lifestyle</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/E_ugc_home.jpg" alt="">
+            <div class="scrim bottom-only"></div>
+            <h3 class="vis-headline bottom serif sm">Get the spark back.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Most men over 40 quietly add a 0.25g scoop to their morning.
+
+Wild-harvested resin from pristine mountain ranges.
+
+'The Destroyer of Weakness' is what 3,000 years of Ayurveda named it.
+
+30-day guarantee.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Bring the spark back. Naturally.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Supports male vitality.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Shop Now</span></div></div>
+          </div>
+        </article>
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">4A.2</span><span class="concept-format">Bedside still life</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/C_jar_box_marble.jpg" alt="">
+            <div class="scrim top-only"></div>
+            <h3 class="vis-headline top serif sm">The bedside jar most<br>men won't post.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">The black resin men over 40 quietly keep next to the bed.
+
+Wild-harvested from high-altitude rock crevices.
+
+84+ trace minerals.
+
+'The Destroyer of Weakness' is what 3,000 years of Ayurveda named it.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">Support male vitality. Naturally.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Supports vitality.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Learn More</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ANGLE 4B -->
+    <div class="angle-block">
+      <div class="angle-header">
+        <span class="angle-tag">Angle 4B · 3,000 Years Before Viagra</span>
+        <span class="angle-line">"The high-altitude supplement men used 3,000 years before there was a pill."</span>
+      </div>
+      <div class="concept-grid">
+
+        <article class="concept-card">
+          <div class="concept-id-bar"><span class="concept-id">4B.1</span><span class="concept-format">Cinematic heritage</span></div>
+          <div class="concept-visual">
+            <img src="./shilajit_images/G_red_rock.jpg" alt="">
+            <div class="scrim"></div>
+            <h3 class="vis-headline top serif" style="font-size:4.6cqw; line-height:1.15;">3,000 years before<br>there was a pill.</h3>
+          </div>
+          <div class="concept-copy">
+            <div class="field"><div class="field-label">Primary text</div><div class="field-value pt">Long before the modern pill, there was a black resin from the highest mountains on earth.
+
+Naturally supports energy, drive, and male vitality.
+
+Naturally boosts your T.
+
+Inside one jar: fulvic acid, humic acid, 84+ trace minerals, antioxidants.
+
+Wild-harvested. Purified in our US facilities. Third-party tested.
+
+3,000 years of Ayurveda. We just put it in a jar.</div></div>
+            <div class="field"><div class="field-label">Headline</div><div class="field-value headline">3,000 years of male vitality.</div></div>
+            <div class="field"><div class="field-label">Description</div><div class="field-value">Ancient. Lab-tested.</div></div>
+            <div class="field"><div class="field-label">CTA</div><div class="field-value"><span class="cta-pill">Learn More</span></div></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="foot-block">
+        <strong>Source asset map</strong>
+        <ul>
+          <li><code>A</code> 3.jpg · hand-dip studio (×2)</li>
+          <li><code>B</code> DSC06877.jpg · marble counter (×2)</li>
+          <li><code>C</code> 672A1696.jpg · jar + box marble (×3)</li>
+          <li><code>D</code> Shilajit-04.jpg · raw resin · USA (×2)</li>
+          <li><code>E</code> IMG_5745.jpg · UGC home (×4)</li>
+          <li><code>F</code> Shilajit-01.jpg · jar isolate (×1)</li>
+          <li><code>G</code> IMG_7148.jpg · Red Rock canyon (×2)</li>
+          <li><code>H</code> 672A4368.jpg · marble dip · masculine (×1)</li>
+          <li>+ coffee scene (designer sources) for 3A.1 / 3A.2 left halves</li>
+        </ul>
+      </div>
+      <div class="foot-block">
+        <strong>Concept totals</strong>
+        <ul>
+          <li>Persona 1 · Lifter — 6 ads</li>
+          <li>Persona 2 · Dad — 3 ads</li>
+          <li>Persona 3 · Office — 5 ads</li>
+          <li>Persona 4 · Vitality — 3 ads</li>
+          <li>Total — 17 ads · 8 angles</li>
+        </ul>
+      </div>
+      <div class="foot-block">
+        <strong>Next steps</strong>
+        <ul>
+          <li>1 · Approve concept-by-concept or flag changes</li>
+          <li>2 · Source asset cleanup — confirm any reshoots needed for couple shot (4A.1) + bedside re-style (4A.2)</li>
+          <li>3 · Designer renders 1:1 hero per concept, then 4:5 + 9:16 variants</li>
+          <li>4 · QA pass for compliance words + stat citations</li>
+          <li>5 · Upload to Meta US testing campaign — own ad set per concept</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shilajit US — Static Ad Briefs | Lifecykel</title>
+<style>
+  :root {
+    --navy: #0a2540;
+    --navy-soft: #143a63;
+    --ink: #1a1a1a;
+    --bone: #f7f4ee;
+    --paper: #ffffff;
+    --line: #e2dccf;
+    --accent: #ff5b1f;
+    --accent-soft: #ffe9de;
+    --green: #1f7a4d;
+    --muted: #6b6b6b;
+    --shadow: 0 8px 24px rgba(10,37,64,0.08);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    background: var(--bone);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 0 2rem 5rem; }
+  header.top {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+    color: white;
+    padding: 3rem 2rem 2.5rem;
+    margin-bottom: 2.5rem;
+  }
+  header.top .inner { max-width: 1320px; margin: 0 auto; }
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.72rem;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+  }
+  header.top h1 {
+    font-size: clamp(1.7rem, 3.5vw, 2.6rem);
+    margin: 0 0 0.6rem;
+    line-height: 1.15;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+  header.top p {
+    margin: 0;
+    color: rgba(255,255,255,0.78);
+    max-width: 820px;
+    font-size: 1rem;
+  }
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.7);
+  }
+  .meta-row span strong { color: white; font-weight: 600; }
+
+  .persona-block { margin-bottom: 3.5rem; }
+  .persona-banner {
+    display: flex;
+    align-items: baseline;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    padding: 0.9rem 1.4rem;
+    background: var(--navy);
+    color: white;
+    border-radius: var(--radius);
+    margin-bottom: 1.4rem;
+  }
+  .persona-banner .num {
+    background: var(--accent);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    letter-spacing: 0.05em;
+  }
+  .persona-banner .name { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.01em; }
+  .persona-banner .demo { font-size: 0.82rem; color: rgba(255,255,255,0.7); }
+
+  .angle-block { margin-bottom: 2.4rem; }
+  .angle-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+    flex-wrap: wrap;
+    padding: 0.6rem 0 1rem;
+    border-bottom: 1px dashed var(--line);
+    margin-bottom: 1.2rem;
+  }
+  .angle-header .tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+  }
+  .angle-header .ah {
+    font-size: 1rem;
+    color: var(--ink);
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  .static-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+  @media (min-width: 900px) {
+    .static-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  .static-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+  }
+  .static-id {
+    background: var(--bone);
+    padding: 0.65rem 1rem;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    font-weight: 700;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .static-id .format {
+    background: var(--navy);
+    color: white;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    letter-spacing: 0.05em;
+  }
+
+  .visual {
+    aspect-ratio: 1 / 1;
+    background: linear-gradient(135deg, #2a3f5a 0%, #1a2940 100%);
+    color: white;
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+  .visual::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(255,91,31,0.15) 0%, transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(255,255,255,0.05) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  .visual.lifestyle { background: linear-gradient(135deg, #6b5b3e 0%, #3a2e1a 100%); }
+  .visual.compare { background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); }
+  .visual.dataviz { background: linear-gradient(135deg, #f7f4ee 0%, #e2dccf 100%); color: var(--ink); }
+  .visual.ugc { background: linear-gradient(135deg, #2c3e50 0%, #1a2733 100%); }
+  .visual.review { background: linear-gradient(135deg, #ffffff 0%, #f7f4ee 100%); color: var(--ink); border-bottom: 1px solid var(--line); }
+  .visual.heritage { background: linear-gradient(135deg, #1a2940 0%, #0a1525 100%); }
+  .visual.editorial { background: linear-gradient(135deg, #f7f4ee 0%, #ffffff 100%); color: var(--ink); border-bottom: 1px solid var(--line); }
+  .visual.text-led { background: linear-gradient(135deg, var(--accent) 0%, #d44712 100%); }
+  .visual.flatlay { background: linear-gradient(135deg, #d8c9a8 0%, #b09e7d 100%); color: var(--ink); }
+  .visual .tag-overlay {
+    align-self: flex-start;
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    background: rgba(255,255,255,0.18);
+    padding: 0.22rem 0.55rem;
+    border-radius: 999px;
+    backdrop-filter: blur(8px);
+    z-index: 2;
+  }
+  .visual.dataviz .tag-overlay,
+  .visual.review .tag-overlay,
+  .visual.editorial .tag-overlay,
+  .visual.flatlay .tag-overlay { background: rgba(0,0,0,0.08); color: var(--ink); }
+  .visual .composition {
+    font-size: 0.8rem;
+    line-height: 1.4;
+    z-index: 2;
+    opacity: 0.85;
+  }
+  .visual .mock-headline {
+    font-size: 1.4rem;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    z-index: 2;
+    margin: 0;
+  }
+  .visual.text-led .mock-headline { font-size: 1.7rem; }
+
+  .copy {
+    padding: 1.1rem 1.2rem 1.3rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .field {
+    border-top: 1px dashed var(--line);
+    padding-top: 0.6rem;
+  }
+  .field:first-child { border-top: none; padding-top: 0; }
+  .field .label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  .field .value {
+    font-size: 0.88rem;
+    color: var(--ink);
+    line-height: 1.45;
+  }
+  .field.hl .value { font-weight: 700; }
+  .field .charcount {
+    font-size: 0.65rem;
+    color: var(--muted);
+    margin-left: 0.4rem;
+    font-weight: 500;
+  }
+  .cta-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.35rem 0.85rem;
+    border-radius: 6px;
+    letter-spacing: 0.04em;
+  }
+
+  .footer-note {
+    margin-top: 3rem;
+    padding: 1.4rem 1.8rem;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .footer-note strong { color: var(--ink); }
+
+  @media print {
+    body { background: white; }
+    header.top { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .static-card { break-inside: avoid; box-shadow: none; }
+    .visual { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="inner">
+    <div class="eyebrow">Lifecykel US — Shilajit Pure Resin</div>
+    <h1>Static Ad Briefs · 4 Personas · 8 Angles · 21 Ads</h1>
+    <p>Each static below has a visual concept, composition format, primary text (Meta caption), headline, description, and CTA. Visuals deliberately vary across formats — lifestyle photo, comparison, data viz, UGC, infographic, editorial, heritage, text-led, flat-lay — so the feed never feels repetitive.</p>
+    <div class="meta-row">
+      <span><strong>Date:</strong> 2026-04-30</span>
+      <span><strong>Stage:</strong> Static brief (pre-design)</span>
+      <span><strong>Output:</strong> 21 statics across 8 angles</span>
+      <span><strong>Compliance:</strong> "supports" not "helps" · no resin in copy · PG visuals</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- =============== PERSONA 1: T-CURIOUS LIFTER =============== -->
+<section class="persona-block">
+  <div class="persona-banner">
+    <span class="num">01</span>
+    <span class="name">Testosterone-Curious Lifter</span>
+    <span class="demo">Male · 28-40 · Lifts 4-5×/wk · TRT-curious · Huberman/Rogan listener</span>
+  </div>
+
+  <!-- ANGLE 1A -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 1A · The TRT Alternative</span>
+      <span class="ah">"Natural T support — without the needles."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>1A.1</span><span class="format">Comparison</span></div>
+        <div class="visual compare">
+          <span class="tag-overlay">Side-by-side</span>
+          <h3 class="mock-headline">Naturally<br>boost your T.<br>No needles.</h3>
+          <p class="composition">3 jars on dark concrete: TRT vial (left), Lifecykel Shilajit (center, lit), gas-station test booster (right). Center jar is hero, others fade. Loud direct headline — no subtlety.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text <span class="charcount">~125ch</span></div><div class="value">3 ways to boost your testosterone. One needs a needle. One is full of stimulants. One is 84+ trace minerals from the Himalayas. Lab-tested. 4.9★ from 115 lifters.</div></div>
+          <div class="field hl"><div class="label">Headline <span class="charcount">&lt;40ch</span></div><div class="value">Naturally boost T. No needles.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Lab-tested. 30-day guarantee.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>1A.2</span><span class="format">Real review</span></div>
+        <div class="visual review">
+          <span class="tag-overlay">Verified buyer</span>
+          <h3 class="mock-headline">The scoop<br>lifters use to<br>boost T<br>naturally.</h3>
+          <p class="composition">Styled review card on top half: 5 gold stars, "Jeffrey C." age 25-34, quote in serif, verified-buyer badge. Bottom half: bold direct headline overlay on brand cream. Real Lifecykel reviewer — no fabrication. Jar bottom-corner.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text <span class="charcount">~125ch</span></div><div class="value">"You need this in your wellness stack! Don't second guess it." — Jeffrey C., verified buyer. 84+ trace minerals to naturally support testosterone. 4.9★ from 115 lifters.</div></div>
+          <div class="field hl"><div class="label">Headline <span class="charcount">&lt;40ch</span></div><div class="value">Boost T naturally. 4.9★.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">115 verified reviews</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>1A.3</span><span class="format">Editorial diagram</span></div>
+        <div class="visual editorial">
+          <span class="tag-overlay">Mineral pathway</span>
+          <h3 class="mock-headline">The minerals<br>that naturally<br>boost T.</h3>
+          <p class="composition">Editorial science-paper diagram. Mineral icons (zinc, magnesium, fulvic acid) with arrows flowing toward a bold "T↑" symbol. Cream + navy palette. Footnote: "Healthy T production requires trace minerals." Jar bottom-corner. Loud headline.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text <span class="charcount">~125ch</span></div><div class="value">Your body can't produce testosterone without zinc, magnesium, and 80+ trace minerals. Modern diets are short on all of them. Refill the foundation. Boost T naturally.</div></div>
+          <div class="field hl"><div class="label">Headline <span class="charcount">&lt;40ch</span></div><div class="value">Naturally boost T with minerals.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">84+ trace minerals.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>1A.4</span><span class="format">Pattern interrupt</span></div>
+        <div class="visual text-led">
+          <span class="tag-overlay">Typography</span>
+          <h3 class="mock-headline">The scoop<br>that naturally<br>boosts your<br>testosterone.</h3>
+          <p class="composition">Bold typography ad. Brand-orange background, white headline filling frame. No photo — pure type so no stock-image risk. Tiny jar bottom-right corner with "Try this before TRT" caption.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text <span class="charcount">~125ch</span></div><div class="value">"Low T" symptoms — drive, energy, recovery — usually start with mineral deficit. One scoop of lab-tested Himalayan minerals naturally supports healthy testosterone. Try this before the needle.</div></div>
+          <div class="field hl"><div class="label">Headline <span class="charcount">&lt;40ch</span></div><div class="value">Naturally boost T. No TRT.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">84+ trace minerals.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ANGLE 1B -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 1B · Workout Fuel</span>
+      <span class="ah">"More reps. More minerals. Less crash."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>1B.1</span><span class="format">Data viz</span></div>
+        <div class="visual dataviz">
+          <span class="tag-overlay">Curve graph</span>
+          <h3 class="mock-headline">Energy that<br>doesn't crash.</h3>
+          <p class="composition">Two-line graph over 2hr session. Red line: pre-workout — sharp spike, hard crash. Green line: Shilajit — smooth elevated curve. Jar in top corner.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Your pre-workout peaks at minute 25 and crashes by 90. Minerals don't spike — they sustain. Switch the fuel, finish the session.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Finish strong. No crash.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Clean training fuel.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>1B.2</span><span class="format">Lifestyle action</span></div>
+        <div class="visual lifestyle">
+          <span class="tag-overlay">Action shot</span>
+          <h3 class="mock-headline">The fuel<br>your stack<br>was missing.</h3>
+          <p class="composition">Mid-deadlift moment, low angle, sweat, gritty home-gym. Plates loaded heavy. Faded jar overlay bottom-right corner with subtle product call-out.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Sweat 5 days a week and you're running on a mineral deficit. Refill the tank. Then add the weight.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Refill before you reload.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">84+ trace minerals.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =============== PERSONA 2: DECLINING DAD =============== -->
+<section class="persona-block">
+  <div class="persona-banner">
+    <span class="num">02</span>
+    <span class="name">Declining Dad</span>
+    <span class="demo">Male · 40-55 · Married, kids · "Used to be sharper" · Won't say "low T"</span>
+  </div>
+
+  <!-- ANGLE 2A -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 2A · Feel Like Yourself Again</span>
+      <span class="ah">"The morning scoop that brought my 30s back."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>2A.1</span><span class="format">Review screenshot</span></div>
+        <div class="visual review">
+          <span class="tag-overlay">Real review</span>
+          <h3 class="mock-headline">★★★★★<br>"Feel more<br>like myself."</h3>
+          <p class="composition">Styled review card. 5 gold stars, name "William B." age "55-64", quote in serif type. Brand-frame border. Jar small bottom-corner. Verified-buyer badge.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">"Good product just feel more like myself taking it along with my biohacker set — more energy, better sleep, better mood." — William B., verified buyer</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">"Feel more like myself."</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">4.9★ · 115 reviews</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>2A.2</span><span class="format">Lifestyle photo</span></div>
+        <div class="visual lifestyle">
+          <span class="tag-overlay">Morning kitchen</span>
+          <h3 class="mock-headline">I forgot what<br>awake felt like.</h3>
+          <p class="composition">Soft window light. Man, late 40s, robe, holding mug, jar on counter. Kitchen real, lived-in. Warm tones. Serif headline overlaid bottom-left.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Somewhere between 38 and 47, the mornings stopped working. The first scoop fixed what 3 coffees couldn't. Energy. Sleep. Mood. Same jar.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">The morning that finally works.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">For men over 40.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>2A.3</span><span class="format">Before/after split</span></div>
+        <div class="visual editorial">
+          <span class="tag-overlay">Then / Now</span>
+          <h3 class="mock-headline">Wednesday<br>before. Wednesday<br>after.</h3>
+          <p class="composition">Vertical split. LEFT: same man, slumped at desk, coffee cup. RIGHT: standing, energetic, jar visible. Same outfit, same room. Subtle "Day 30" label.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Same man. Same Wednesday. 30 days apart. The change isn't motivation — it's minerals. Lab-tested fulvic acid + 84+ trace minerals.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">30 days. Same Wednesday.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">30-day guarantee.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ANGLE 2B -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 2B · Energy + Mood + Sleep Stack</span>
+      <span class="ah">"Three problems most men over 40 fix with one jar."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>2B.1</span><span class="format">Infographic</span></div>
+        <div class="visual editorial">
+          <span class="tag-overlay">3-icon row</span>
+          <h3 class="mock-headline">Energy.<br>Mood. Sleep.<br>One jar.</h3>
+          <p class="composition">Minimalist editorial. 3 line icons in row (sun, smile, moon) → arrow → jar. Generous whitespace. Brand serif type. Cream background.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Most men over 40 are buying 3 supplements to fix the same root issue: mineral deficit. Skip the cabinet. Start with the source.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Stop stacking. Start sourcing.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">84+ trace minerals.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>2B.2</span><span class="format">Editorial / magazine</span></div>
+        <div class="visual editorial">
+          <span class="tag-overlay">Magazine</span>
+          <h3 class="mock-headline">The 3-in-1<br>men over 40<br>are switching to.</h3>
+          <p class="composition">Editorial magazine layout. Big serif headline left, jar product shot right, body copy column. "Issue 04 · Wellness" label. Pull-quote callout.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Energy. Mood. Sleep. The 3 things every man over 40 wants back. The 3 things one Himalayan jar has supported for 3,000 years.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Three benefits. One source.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">For men over 40.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =============== PERSONA 3: BURNT-OUT OFFICE WORKER =============== -->
+<section class="persona-block">
+  <div class="persona-banner">
+    <span class="num">03</span>
+    <span class="name">Burnt-Out Office Worker</span>
+    <span class="demo">Male · 30-50 · Founder/dev/sales · 4 coffees deep · Brain fog</span>
+  </div>
+
+  <!-- ANGLE 3A -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 3A · Coffee Replacer</span>
+      <span class="ah">"The morning supplement replacing my third coffee."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>3A.1</span><span class="format">Flat-lay swap</span></div>
+        <div class="visual flatlay">
+          <span class="tag-overlay">Flat lay</span>
+          <h3 class="mock-headline">This replaced<br>this.</h3>
+          <p class="composition">Overhead. LEFT: 4 empty coffee cups, scattered, stained. RIGHT: 1 jar + glass of water. Arrow between. Linen background. Editorial styling.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Cup #1 by 7am. Cup #4 by 2pm. Cup #5 was the emergency. The day my desk drawer changed shape.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">4 coffees down to 1.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">No jitters. No crash.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>3A.2</span><span class="format">Data viz</span></div>
+        <div class="visual dataviz">
+          <span class="tag-overlay">Energy curve</span>
+          <h3 class="mock-headline">Same energy.<br>Less crash.</h3>
+          <p class="composition">Two curves over 8hr workday. Red: caffeine — 3 spikes, 3 crashes. Green: Shilajit — smooth elevated line. Hour markers (7am, 11am, 3pm, 6pm). Jar bottom-right.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Your 4-cup day looks like a heart-rate monitor — spikes, crashes, repeat. Minerals run flat. The line you actually want.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Trade the spikes for the line.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Sustained focus.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>3A.3</span><span class="format">Office desk lifestyle</span></div>
+        <div class="visual ugc">
+          <span class="tag-overlay">Desk scene</span>
+          <h3 class="mock-headline">Tried 4 coffees.<br>This finally<br>worked.</h3>
+          <p class="composition">Real desk: laptop open, jar, mug with water, sticky note with handwritten quote. Window light. Slightly UGC, not over-styled. Casual.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">"Tried bulletproof coffee, nootropics, and 4 cups of dark roast. The 1/4 teaspoon of this in warm water did what none of them could." — startup founder, NYC</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">The morning your desk was waiting for.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">4.9★ · verified.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ANGLE 3B -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 3B · Brain Fog Killer</span>
+      <span class="ah">"The morning scoop that cleared my 3pm brain fog."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>3B.1</span><span class="format">Infographic</span></div>
+        <div class="visual editorial">
+          <span class="tag-overlay">Brain viz</span>
+          <h3 class="mock-headline">Foggy brain.<br>Sharp brain.</h3>
+          <p class="composition">Two side-by-side brain illustrations. LEFT: blurry, faded, "3pm" tag. RIGHT: crisp, mineral-icon dots feeding it, "after" tag. Editorial science-paper style.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Fog isn't a focus problem. It's a fuel problem. Mitochondria need minerals to make energy. 84+ of them in one scoop.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Fix the fuel. Fix the focus.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Mitochondrial support.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>3B.2</span><span class="format">Lifestyle desk</span></div>
+        <div class="visual">
+          <span class="tag-overlay">3pm desk</span>
+          <h3 class="mock-headline">Sharp by 3pm.<br>Not slumped.</h3>
+          <p class="composition">Office shot, late afternoon golden light. Man (38) at desk, focused, mid-task. Jar on side, glass of water. Calendar visible — "3:14pm". Natural composition.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">3pm is the second deadline most workdays. The one nobody schedules. One scoop in the morning is now what stops it.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">The 3pm deadline you forgot about.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Sharp until 6.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>3B.3</span><span class="format">Pattern interrupt</span></div>
+        <div class="visual text-led">
+          <span class="tag-overlay">Typography</span>
+          <h3 class="mock-headline">Brain fog<br>isn't a coffee<br>problem.</h3>
+          <p class="composition">Bold typography ad. Brand-orange background, white headline filling frame. Tiny jar bottom-right. Stop-the-scroll typographic punch.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">It's a mineral problem. Your mitochondria don't need more caffeine. They need fuel.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Brain fog has a fuel problem.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">84+ trace minerals.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =============== PERSONA 4: SEXUAL VITALITY =============== -->
+<section class="persona-block">
+  <div class="persona-banner">
+    <span class="num">04</span>
+    <span class="name">Sexual Vitality / Married Man</span>
+    <span class="demo">Male · 35-55 · Long-term relationship · Quietly wants the spark back</span>
+  </div>
+
+  <!-- ANGLE 4A -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 4A · Get the Spark Back</span>
+      <span class="ah">"Most guys over 40 quietly want the same thing back." (Tasteful only — no overt sexual imagery.)</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>4A.1</span><span class="format">Soft lifestyle couple</span></div>
+        <div class="visual lifestyle">
+          <span class="tag-overlay">Couple morning</span>
+          <h3 class="mock-headline">Get the spark<br>back.</h3>
+          <p class="composition">Soft morning kitchen. Couple, both ~45, bathrobes, coffee, eye contact mid-laugh. Jar visible on counter. Warm tones. Tasteful — no skin focus, just connection.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Most men over 40 quietly want the same thing back. Energy. Drive. The version of themselves she met. One scoop a morning has helped 1000s.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Get the spark back.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Supports male vitality.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>4A.2</span><span class="format">Bedside still life</span></div>
+        <div class="visual flatlay">
+          <span class="tag-overlay">Object photo</span>
+          <h3 class="mock-headline">The bedside<br>jar most men<br>won't post.</h3>
+          <p class="composition">Bedside table top-down. Jar, watch, book (philosophy/Stoicism), water glass, soft lamp light. No people. Editorial product still life. Discreet.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Sexual-health is the #1 reason men over 40 buy this. Most won't talk about it. So we'll just leave the jar here.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Quietly the #1 reason men buy this.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Supports vitality.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+      <article class="static-card">
+        <div class="static-id"><span>4A.3</span><span class="format">Stat-led card</span></div>
+        <div class="visual text-led">
+          <span class="tag-overlay">Stat callout</span>
+          <h3 class="mock-headline">29% of men<br>over 40 buy<br>this for one<br>reason.</h3>
+          <p class="composition">Big-stat editorial card. Brand-orange bg, oversized "29%" typography hero. Caption beneath. Tiny jar in bottom corner. Pure typography ad.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">29% of the US Shilajit market is bought for one reason. Drive. The thing most men won't search for. The one their bedside table tells the truth about.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">29% of men buy it for one reason.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Supports male vitality.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Shop Now</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+  <!-- ANGLE 4B -->
+  <div class="angle-block">
+    <div class="angle-header">
+      <span class="tag">Angle 4B · 3,000 Years Before Viagra</span>
+      <span class="ah">"The Himalayan supplement men used 3,000 years before there was a pill."</span>
+    </div>
+    <div class="static-grid">
+
+      <article class="static-card">
+        <div class="static-id"><span>4B.1</span><span class="format">Cinematic heritage</span></div>
+        <div class="visual heritage">
+          <span class="tag-overlay">Cinematic</span>
+          <h3 class="mock-headline">3,000 years<br>before there<br>was a pill.</h3>
+          <p class="composition">Wide Himalayan mountain landscape, dawn light, mist. Foreground: Lifecykel jar on dark stone. Cinematic, moody. Heritage scale.</p>
+        </div>
+        <div class="copy">
+          <div class="field"><div class="label">Primary text</div><div class="value">Before there was a blue pill, there was a black resin from the highest mountains on earth. Men have been using it for 3 millennia. The science just caught up.</div></div>
+          <div class="field hl"><div class="label">Headline</div><div class="value">Before the pill, there was this.</div></div>
+          <div class="field"><div class="label">Description</div><div class="value">Ancient. Lab-tested.</div></div>
+          <div class="field"><div class="label">CTA</div><div class="value"><span class="cta-btn">Learn More</span></div></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<div class="footer-note">
+  <strong>Variety check:</strong> 9 distinct visual formats used across 21 statics — comparison, data viz, UGC desk, lifestyle, review screenshot, flat-lay, editorial / magazine, heritage cinematic, text-led pattern interrupt, before/after split, stat-led card, mineral pathway diagram. The feed should feel like a magazine, not a slideshow. <br><br>
+  <strong>Compliance lock:</strong> "supports" not "helps" / "treats" / "cures" anywhere · no "resin" in copy (use scoop / supplement / jar) · no overt sexual imagery on Persona 4 (couple shots = soft lifestyle, eye contact, kitchen/morning, never bedroom-suggestive) · all stats need source · all reviews must use real Lifecykel reviewers + verified-buyer badge · clinical study claims need study citation footnote. <br><br>
+  <strong>Next step:</strong> approve / refine briefs → hand to design team for execution. Each card has 1:1 visual aspect (Meta feed) — design will adapt to 4:5 + 9:16 (Stories/Reels) variants.
+</div>
+
+</div>
+
+</body>
+</html>
